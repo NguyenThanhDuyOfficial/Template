@@ -1,0 +1,12 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint-format:
+      glob: "*.{js,ts,jsx,tsx,json,css,md}"
+      run: pnpm biome check --write {staged_files}
+      stage_fixed: true
+
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm commitlint --edit {1}
