@@ -1,0 +1,31 @@
+{
+	"name": "kis",
+	"version": "1.0.0",
+	"description": "    Awesome runbook for IT Support 'Culi' ",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"check-types": "tsc --noEmit",
+		"biome": "pnpm biome check --write"
+	},
+	"author": "NguyenThanhDuyOfficial",
+	"license": "GPL-3.0-only",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.29.0",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@12.29.0",
+	"type": "module",
+	"private": true,
+	"devDependencies": {
+		"@kis/typescript-config": "workspace:*",
+		"@biomejs/biome": "2.6.10",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
+		"lefthook": "^2.3.2",
+		"lint-staged": "^17.7.0",
+		"turbo": "^2.11.14"
+	}
+}

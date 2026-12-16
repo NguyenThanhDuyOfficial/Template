@@ -1,0 +1,3 @@
+{
+	"extends": "@kis/typescript-config/base.json"
+}
